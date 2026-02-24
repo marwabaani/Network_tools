@@ -24,7 +24,7 @@ network-tools/
 pip install requests beautifulsoup4 urllib3
 ```
 
-`socket` is built into Python — no install needed.
+`socket` is built into Python: no install needed.
 
 
 
@@ -52,16 +52,16 @@ Port 443 is open
 
 ## Packet Sniffer
 
-Two scripts that work together — one listens for raw packets, the other sends a test packet.
+Two scripts that work together: one listens for raw packets, the other sends a test packet.
 
 Requires **Administrator / root** privileges to run.
 
-**Step 1 — Start the sniffer:**
+**Step 1: Start the sniffer:**
 ```bash
 python packet_sniffer.py
 ```
 
-**Step 2 — Send a test packet (in a second terminal):**
+**Step 2: Send a test packet (in a second terminal):**
 ```bash
 python send_packet.py
 ```
