@@ -98,9 +98,3 @@ https://example.com/contact
 
 Total de liens trouvés: 3
 ```
-
-
-## Legal Notice
-
-These tools are provided for **learning purposes only**. The author is not responsible for any misuse. Always get **written permission** before scanning or sniffing any network you don't own.
-
